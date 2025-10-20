@@ -1,0 +1,22 @@
+{
+  "ten_cong_ty": "Công ty TNHH ABC",
+  "dia_chi": "123 Đường Trần Phú, Hà Nội",
+  "don_vi": [
+    {
+      "ten_don_vi": "Phòng Kế Toán",
+      "so_nhan_vien": 5
+    },
+    {
+      "ten_don_vi": "Phòng Kỹ Thuật",
+      "so_nhan_vien": 8
+    },
+    {
+      "ten_don_vi": "Phòng Nhân Sự",
+      "so_nhan_vien": 4
+    },
+    {
+      "ten_don_vi": "Phòng Kinh Doanh",
+      "so_nhan_vien": 6
+    }
+  ]
+}

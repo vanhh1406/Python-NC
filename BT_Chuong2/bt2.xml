@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ds_sinhvien>
+    <sinhvien>
+    <masv>24174600033</masv>
+    <tensv>Nguyễn Thị Vân Anh</tensv>
+    <namsinh>2006</namsinh>
+    <lop>DHKL18A1HN</lop>
+    <gioitinh>Nữ</gioitinh>
+    </sinhvien>
+
+    <sinhvien>
+    <masv>24174600034</masv>
+    <tensv>Nguyễn Văn A</tensv>
+    <namsinh>2006</namsinh>
+    <lop>DHKL18A1HN</lop>
+    <gioitinh>NNam</gioitinh>
+    </sinhvien>
+</ds_sinhvien>
